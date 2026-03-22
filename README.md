@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# Web_App-Mall_Shop_App
+In this project I want to make a fully functional application using the latest technologies used in production in building and administrating a web application. My goal is to learn as much as possible to use React.JS frameworks, how a web app is built, maintained and also how to run this app using concepts of Docker and fault tolerant systems.
+>>>>>>> 78f9b674bfe20b1825621409d76da89e7860b08b
